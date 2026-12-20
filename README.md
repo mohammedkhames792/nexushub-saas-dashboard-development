@@ -98,62 +98,69 @@ Edits to projects, tasks, team members, notifications, and preferences persist i
 
 ## Project Structure
 
-```text
-index.html              Vite entry and initial theme setup
-public/favicon.svg      NexusHub favicon
-public/screenshots/     Preview screenshots for README
+text
+index.html Vite entry and initial theme setup
+public/favicon.svg NexusHub favicon
+public/screenshots/ Preview screenshots for README
 src/
-├── app/                Router and 404 page
-├── components/         Reusable UI, layout, and charts
-├── constants/          Navigation, options, and sample seed data
-├── features/           Dashboard, analytics, projects, tasks, team, and other sections
-├── hooks/              Theme, analytics, pagination, search, and hydration
-├── lib/                Validation, formatting, CSV, and storage helpers
-├── services/           Sample data and simulated account logic
-├── stores/             Zustand state and browser persistence
-├── types/              Shared domain types
-└── utils/              Date, color, ID, and class-name helpers
-Run Locally
-Prerequisites
-Node.js ^20.19.0 or >=22.12.0 and npm
+├── app/ Router and 404 page
+├── components/ Reusable UI, layout, and charts
+├── constants/ Navigation, options, and sample seed data
+├── features/ Dashboard, analytics, projects, tasks, team, and other sections
+├── hooks/ Theme, analytics, pagination, search, and hydration
+├── lib/ Validation, formatting, CSV, and storage helpers
+├── services/ Sample data and simulated account logic
+├── stores/ Zustand state and browser persistence
+├── types/ Shared domain types
+└── utils/ Date, color, ID, and class-name helpers
 
-Install & Start
-Bash
+## Run Locally
+
+### Prerequisites
+
+- **Node.js** `^20.19.0` or `>=22.12.0` and **npm**
+
+### Install & Start
+
+```bash
 npm ci --include=dev
 npm run dev
-Vite typically serves on http://localhost:5173. Dev dependencies are required so TypeScript (tsc) is available locally.
 
-Typecheck, Build & Preview
-Bash
+```
+
+Vite typically serves on `http://localhost:5173`. Dev dependencies are required so TypeScript (`tsc`) is available locally.
+
+### Typecheck, Build & Preview
+
+```bash
 npm run typecheck
 npm run build
 npm run preview
-npm run build runs type-checking before Vite and outputs to dist/ (preview usually runs on port 4173). Chart bundles may emit a Vite chunk-size warning even on successful builds. Automated lint and browser E2E suites are not configured yet.
 
-Demo Scope & Limitations
-Sample Data Only: Analytics, performance scores, and transactions are generated mock data with no real payments or refunds.
+```
 
-Simulated Auth & Guards: Demo passwords are reversibly encoded in browser storage (not hashed), and route guards are client-side only.
+`npm run build` runs type-checking before Vite and outputs to `dist/` (preview usually runs on port `4173`). Chart bundles may emit a Vite chunk-size warning even on successful builds. Automated lint and browser E2E suites are not configured yet.
 
-Local Storage Scope: Custom demo accounts in the same browser share the local workspace; deleting an account does not wipe workspace data. Storage may be blocked or cleared.
+---
 
-Non-Active Settings: Password reset does not send email; 2FA, devices, and email/push toggles are UI demonstrations. Language, timezone, and currency preferences do not yet localize the full app.
+## Demo Scope & Limitations
 
-Deploy on Vercel
-Push the repository to GitHub.
+- **Sample Data Only:** Analytics, performance scores, and transactions are generated mock data with no real payments or refunds.
+- **Simulated Auth & Guards:** Demo passwords are reversibly encoded in browser storage (not hashed), and route guards are client-side only.
+- **Local Storage Scope:** Custom demo accounts in the same browser share the local workspace; deleting an account does not wipe workspace data. Storage may be blocked or cleared.
+- **Non-Active Settings:** Password reset does not send email; 2FA, devices, and email/push toggles are UI demonstrations. Language, timezone, and currency preferences do not yet localize the full app.
 
-Import into Vercel with the Vite preset and repository root.
+---
 
-Set build command to npm run build and output directory to dist.
+## Deploy on Vercel
 
-Verify demo login, routing, and mobile responsiveness on the live deployment.
+1. Push the repository to GitHub.
+2. Import into Vercel with the **Vite** preset and repository root.
+3. Set build command to `npm run build` and output directory to `dist`.
+4. Verify demo login, routing, and mobile responsiveness on the live deployment.
 
-## 👨‍💻 Developer
-
-**Mohamed Khamis** — Front-End Developer
+## Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-Account-181717?style=flat&logo=github)](https://github.com/mohammedkhames792)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-khamis-b50485270/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-0F172A?style=flat&logo=google-chrome)](https://my-portfolio-three-lemon-10.vercel.app/)
-
-```
